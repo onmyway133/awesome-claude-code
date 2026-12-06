@@ -200,6 +200,7 @@ MCP servers connecting Claude Code to external services. Extend capabilities wit
 | [mcp-server-guide](https://github.com/figma/mcp-server-guide) | ![Stars](https://img.shields.io/github/stars/figma/mcp-server-guide?style=flat) | Official Figma guide for setting up and using their MCP server |
 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | ![Stars](https://img.shields.io/github/stars/czlonkowski/n8n-mcp?style=flat) | Access to n8n's 1,239 workflow automation nodes |
 | [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | ![Stars](https://img.shields.io/github/stars/anthropics/claude-plugins-official?style=flat) | Official Anthropic-managed plugin directory |
+| [klingai-tech/claude-plugin](https://github.com/klingai-tech/claude-plugin) | ![Stars](https://img.shields.io/github/stars/klingai-tech/claude-plugin?style=flat) | Official Kling AI video, image, storyboard, and OAuth 2.1 MCP plugin |
 
 **Figma Design Resources:**
 
