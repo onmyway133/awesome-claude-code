@@ -169,6 +169,7 @@ Reusable skill packs and CLAUDE.md configurations that extend Claude's capabilit
 | [superpowers](https://github.com/obra/superpowers) | ![Stars](https://img.shields.io/github/stars/obra/superpowers?style=flat) | Agentic skills framework with a proven software development methodology |
 | [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | ![Stars](https://img.shields.io/github/stars/forrestchang/andrej-karpathy-skills?style=flat) | Single CLAUDE.md distilling Andrej Karpathy's observations on LLM coding pitfalls into actionable rules |
 | [agent-skills](https://github.com/addyosmani/agent-skills) | ![Stars](https://img.shields.io/github/stars/addyosmani/agent-skills?style=flat) | Production-grade engineering skills for AI coding agents |
+| [agent-mcp](https://github.com/IMBAwallet/agent-mcp) | ![Stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp?style=flat) | MIT-licensed `imba-agent` skill, Claude Code plugin, and Streamable HTTP MCP servers for Ed25519 prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards, and KYT screening with zero crypto-withdrawal endpoints |
 
 ---
 
