@@ -56,6 +56,7 @@ Pre-configured agents designed to excel at specific tasks. Drop them into your w
 | [awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | ![Stars](https://img.shields.io/github/stars/VoltAgent/awesome-claude-code-subagents?style=flat) | Collection of 100+ specialized subagents for development tasks |
 | [awesome-claude-agents](https://github.com/rahulvrane/awesome-claude-agents) | ![Stars](https://img.shields.io/github/stars/rahulvrane/awesome-claude-agents?style=flat) | Comprehensive directory of all available Claude Code agents |
 | [awesome-claude-plugins](https://github.com/ComposioHQ/awesome-claude-plugins) | ![Stars](https://img.shields.io/github/stars/ComposioHQ/awesome-claude-plugins?style=flat) | Production-ready plugins for workflow automation |
+| [ReMynd](https://remyndai.com) | - | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
