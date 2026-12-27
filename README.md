@@ -169,6 +169,7 @@ Reusable skill packs and CLAUDE.md configurations that extend Claude's capabilit
 | [superpowers](https://github.com/obra/superpowers) | ![Stars](https://img.shields.io/github/stars/obra/superpowers?style=flat) | Agentic skills framework with a proven software development methodology |
 | [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | ![Stars](https://img.shields.io/github/stars/forrestchang/andrej-karpathy-skills?style=flat) | Single CLAUDE.md distilling Andrej Karpathy's observations on LLM coding pitfalls into actionable rules |
 | [agent-skills](https://github.com/addyosmani/agent-skills) | ![Stars](https://img.shields.io/github/stars/addyosmani/agent-skills?style=flat) | Production-grade engineering skills for AI coding agents |
+| [healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | ![Stars](https://img.shields.io/github/stars/healthvietnam/healthvietnam.com?style=flat) | 5 installable clinical & nutrition `SKILL.md` skills, 60 browser-private health calculators (60/60 via MCP), 52 specialty quizzes, and zero-auth Streamable HTTP MCP (`https://healthvietnam.com/mcp`, Zero-PHI educational reference) |
 
 ---
 
