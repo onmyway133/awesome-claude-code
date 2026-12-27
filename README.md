@@ -104,6 +104,7 @@ Manage and coordinate multiple Claude instances working together. Essential for 
 | [claude-squad](https://github.com/smtg-ai/claude-squad) | ![Stars](https://img.shields.io/github/stars/smtg-ai/claude-squad?style=flat) | Manage multiple AI terminal agents simultaneously |
 | [ralph](https://github.com/snarktank/ralph) | ![Stars](https://img.shields.io/github/stars/snarktank/ralph?style=flat) | Autonomous AI agent loop that runs repeatedly until all items in a PRD are completed |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | ![Stars](https://img.shields.io/github/stars/paperclipai/paperclip?style=flat) | Open-source platform that coordinates a team of AI agents (including Claude Code) to run business operations autonomously with dashboards, budgets, and governance |
+| [Alook](https://github.com/alookai/alook) | ![Stars](https://img.shields.io/github/stars/alookai/alook?style=flat) | Open-source local-first multiplayer team chat for sharing local Claude Code, Codex, and OpenCode agents in channels ([Claude group chat](https://alook.ai/claude-group-chat)) |
 
 ---
 
