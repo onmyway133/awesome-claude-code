@@ -169,6 +169,7 @@ Reusable skill packs and CLAUDE.md configurations that extend Claude's capabilit
 | [superpowers](https://github.com/obra/superpowers) | ![Stars](https://img.shields.io/github/stars/obra/superpowers?style=flat) | Agentic skills framework with a proven software development methodology |
 | [andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | ![Stars](https://img.shields.io/github/stars/forrestchang/andrej-karpathy-skills?style=flat) | Single CLAUDE.md distilling Andrej Karpathy's observations on LLM coding pitfalls into actionable rules |
 | [agent-skills](https://github.com/addyosmani/agent-skills) | ![Stars](https://img.shields.io/github/stars/addyosmani/agent-skills?style=flat) | Production-grade engineering skills for AI coding agents |
+| [claude-motion-mcp-starter](https://github.com/tengbot/claude-motion-mcp-starter) | ![Stars](https://img.shields.io/github/stars/tengbot/claude-motion-mcp-starter?style=flat) | MIT skill and MCP starter for planning 60fps HTML-to-MP4 motion graphics and launch videos ([nene.video](https://nene.video/claude-motion)) |
 
 ---
 
